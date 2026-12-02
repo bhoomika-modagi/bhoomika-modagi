@@ -9,9 +9,6 @@
   <a href="mailto:bhoomikamodagi26@gmail.com">
     <img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://bhoomika-modagi.github.io/amp-park/">
-    <img src="https://img.shields.io/badge/Live_Demo_%E2%80%A2_AmpPark-10B981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo" />
-  </a>
 </div>
 
 ---
