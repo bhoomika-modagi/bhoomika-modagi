@@ -1,0 +1,180 @@
+<svg width="900" height="760" viewBox="0 0 900 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="760" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090D16" />
+      <stop offset="50%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#130E24" />
+    </linearGradient>
+    <linearGradient id="neonCyanPink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#EC4899" />
+    </linearGradient>
+    <linearGradient id="cyanBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#06B6D4" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <linearGradient id="purpleBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#EC4899" />
+    </linearGradient>
+    <linearGradient id="greenBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <rect width="900" height="760" rx="18" fill="url(#bgGrad)" stroke="#1E293B" stroke-width="2" />
+
+  <g opacity="0.07" stroke="#38BDF8" stroke-width="1">
+    <line x1="0" y1="100" x2="900" y2="100" />
+    <line x1="0" y1="200" x2="900" y2="200" />
+    <line x1="0" y1="300" x2="900" y2="300" />
+    <line x1="0" y1="400" x2="900" y2="400" />
+    <line x1="0" y1="500" x2="900" y2="500" />
+    <line x1="0" y1="600" x2="900" y2="600" />
+    <line x1="0" y1="700" x2="900" y2="700" />
+    <line x1="300" y1="0" x2="300" y2="760" />
+    <line x1="600" y1="0" x2="600" y2="760" />
+  </g>
+
+  <circle cx="28" cy="24" r="6" fill="#EF4444" />
+  <circle cx="48" cy="24" r="6" fill="#F59E0B" />
+  <circle cx="68" cy="24" r="6" fill="#10B981" />
+  <text x="92" y="29" fill="#94A3B8" font-family="monospace" font-size="13">bhoomika-modagi / README.md — developer-dashboard</text>
+  <rect x="752" y="12" width="124" height="24" rx="6" fill="#0F172A" stroke="#10B981" />
+  <text x="766" y="28" fill="#34D399" font-family="monospace" font-size="11.5" font-weight="bold">● OPEN TO WORK</text>
+
+  <text x="32" y="82" fill="url(#neonCyanPink)" font-family="monospace" font-size="38" font-weight="bold" letter-spacing="3" filter="url(#glow)">BHOOMIKA MODAGI</text>
+  <text x="32" y="108" fill="#CBD5E1" font-family="sans-serif" font-size="15.5">Full-Stack Software Developer • Cybersecurity &amp; Network Defense • B.E. CSE (2027)</text>
+
+  <rect x="32" y="124" width="84" height="26" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2" />
+  <circle cx="46" cy="137" r="4" fill="#38BDF8" />
+  <text x="56" y="141" fill="#E2E8F0" font-family="monospace" font-size="12">React</text>
+
+  <rect x="124" y="124" width="114" height="26" rx="6" fill="#0F172A" stroke="#A855F7" stroke-width="1.2" />
+  <circle cx="138" cy="137" r="4" fill="#A855F7" />
+  <text x="148" y="141" fill="#E2E8F0" font-family="monospace" font-size="12">Spring Boot</text>
+
+  <rect x="246" y="124" width="94" height="26" rx="6" fill="#0F172A" stroke="#10B981" stroke-width="1.2" />
+  <circle cx="260" cy="137" r="4" fill="#10B981" />
+  <text x="270" y="141" fill="#E2E8F0" font-family="monospace" font-size="12">Node.js</text>
+
+  <rect x="348" y="124" width="114" height="26" rx="6" fill="#0F172A" stroke="#3B82F6" stroke-width="1.2" />
+  <circle cx="362" cy="137" r="4" fill="#3B82F6" />
+  <text x="372" y="141" fill="#E2E8F0" font-family="monospace" font-size="12">TypeScript</text>
+
+  <rect x="470" y="124" width="76" height="26" rx="6" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2" />
+  <circle cx="484" cy="137" r="4" fill="#F59E0B" />
+  <text x="494" y="141" fill="#E2E8F0" font-family="monospace" font-size="12">Java</text>
+
+  <rect x="554" y="124" width="128" height="26" rx="6" fill="#0F172A" stroke="#EC4899" stroke-width="1.2" />
+  <circle cx="568" cy="137" r="4" fill="#EC4899" />
+  <text x="578" y="141" fill="#E2E8F0" font-family="monospace" font-size="12">Cybersecurity</text>
+
+  <rect x="690" y="124" width="84" height="26" rx="6" fill="#0F172A" stroke="#06B6D4" stroke-width="1.2" />
+  <circle cx="704" cy="137" r="4" fill="#06B6D4" />
+  <text x="714" y="141" fill="#E2E8F0" font-family="monospace" font-size="12">MySQL</text>
+
+  <rect x="782" y="124" width="94" height="26" rx="6" fill="#0F172A" stroke="#8B5CF6" stroke-width="1.2" />
+  <circle cx="796" cy="137" r="4" fill="#8B5CF6" />
+  <text x="806" y="141" fill="#E2E8F0" font-family="monospace" font-size="12">Pcap4J</text>
+
+  <rect x="24" y="166" width="852" height="78" rx="12" fill="#0B1120" stroke="#EC4899" stroke-width="1.5" />
+  <text x="44" y="192" fill="#EC4899" font-family="monospace" font-size="22" font-weight="bold">“</text>
+  <text x="66" y="198" fill="#F1F5F9" font-family="monospace" font-size="13.5">Building secure full-stack web applications &amp; real-time network defense systems —</text>
+  <text x="66" y="218" fill="#F1F5F9" font-family="monospace" font-size="13.5">turning ideas into clean, shipped code at Akshaya Institute of Technology, Tumkuru.</text>
+  <text x="844" y="234" fill="#EC4899" font-family="monospace" font-size="22" font-weight="bold">”</text>
+
+  <rect x="24" y="260" width="202" height="76" rx="10" fill="#0B1120" stroke="#10B981" stroke-width="1.5" />
+  <text x="42" y="284" fill="#10B981" font-family="sans-serif" font-size="11.5" font-weight="bold">🚀 SHIPPED BUILDS</text>
+  <text x="42" y="314" fill="#FFFFFF" font-family="monospace" font-size="22" font-weight="bold">5 Projects</text>
+
+  <rect x="240" y="260" width="202" height="76" rx="10" fill="#0B1120" stroke="#EC4899" stroke-width="1.5" />
+  <text x="258" y="284" fill="#EC4899" font-family="sans-serif" font-size="11.5" font-weight="bold">🛡️ FLAGSHIP BUILD</text>
+  <text x="258" y="314" fill="#FFFFFF" font-family="monospace" font-size="20" font-weight="bold">ARP Shield</text>
+
+  <rect x="456" y="260" width="202" height="76" rx="10" fill="#0B1120" stroke="#38BDF8" stroke-width="1.5" />
+  <text x="474" y="284" fill="#38BDF8" font-family="sans-serif" font-size="11.5" font-weight="bold">📜 CERTIFICATIONS</text>
+  <text x="474" y="314" fill="#FFFFFF" font-family="monospace" font-size="22" font-weight="bold">5 Earned</text>
+
+  <rect x="672" y="260" width="204" height="76" rx="10" fill="#0B1120" stroke="#A855F7" stroke-width="1.5" />
+  <text x="690" y="284" fill="#A855F7" font-family="sans-serif" font-size="11.5" font-weight="bold">🎓 B.E. CSE CGPA</text>
+  <text x="690" y="314" fill="#FFFFFF" font-family="monospace" font-size="22" font-weight="bold">7.6 / 10</text>
+
+  <rect x="24" y="352" width="380" height="384" rx="12" fill="#0B1120" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.5" />
+  <text x="42" y="378" fill="#38BDF8" font-family="monospace" font-size="14.5" font-weight="bold">&lt;/&gt; Core Engineering Stack</text>
+
+  <circle cx="46" cy="404" r="3.5" fill="#38BDF8" />
+  <text x="58" y="408" fill="#E2E8F0" font-family="monospace" font-size="12">React / TypeScript</text>
+  <rect x="225" y="399" width="158" height="9" rx="4.5" fill="#1E293B" />
+  <rect x="225" y="399" width="146" height="9" rx="4.5" fill="url(#cyanBar)" />
+
+  <circle cx="46" cy="430" r="3.5" fill="#A855F7" />
+  <text x="58" y="434" fill="#E2E8F0" font-family="monospace" font-size="12">Java / Spring Boot</text>
+  <rect x="225" y="425" width="158" height="9" rx="4.5" fill="#1E293B" />
+  <rect x="225" y="425" width="140" height="9" rx="4.5" fill="url(#purpleBar)" />
+
+  <circle cx="46" cy="456" r="3.5" fill="#10B981" />
+  <text x="58" y="460" fill="#E2E8F0" font-family="monospace" font-size="12">Node.js / REST APIs</text>
+  <rect x="225" y="451" width="158" height="9" rx="4.5" fill="#1E293B" />
+  <rect x="225" y="451" width="136" height="9" rx="4.5" fill="url(#greenBar)" />
+
+  <circle cx="46" cy="482" r="3.5" fill="#EC4899" />
+  <text x="58" y="486" fill="#E2E8F0" font-family="monospace" font-size="12">Cybersecurity / Pcap4J</text>
+  <rect x="225" y="477" width="158" height="9" rx="4.5" fill="#1E293B" />
+  <rect x="225" y="477" width="134" height="9" rx="4.5" fill="url(#purpleBar)" />
+
+  <circle cx="46" cy="508" r="3.5" fill="#F59E0B" />
+  <text x="58" y="512" fill="#E2E8F0" font-family="monospace" font-size="12">MySQL / SQLite</text>
+  <rect x="225" y="503" width="158" height="9" rx="4.5" fill="#1E293B" />
+  <rect x="225" y="503" width="138" height="9" rx="4.5" fill="url(#cyanBar)" />
+
+  <line x1="42" y1="530" x2="386" y2="530" stroke="#1E293B" stroke-width="1.5" />
+
+  <text x="42" y="556" fill="#FBBF24" font-family="monospace" font-size="14.5" font-weight="bold">🏆 Verified Certifications</text>
+
+  <text x="42" y="582" fill="#F1F5F9" font-family="sans-serif" font-size="12" font-weight="bold">• Introduction to Cybersecurity</text>
+  <text x="52" y="596" fill="#94A3B8" font-family="monospace" font-size="10.5">Cisco Networking Academy • Jul 2026</text>
+
+  <text x="42" y="618" fill="#F1F5F9" font-family="sans-serif" font-size="12" font-weight="bold">• Git and GitHub for Developers</text>
+  <text x="52" y="632" fill="#94A3B8" font-family="monospace" font-size="10.5">Infosys Springboard • Jul 2026</text>
+
+  <text x="42" y="654" fill="#F1F5F9" font-family="sans-serif" font-size="12" font-weight="bold">• ACE Coding Interviews: DSA Mastery with Java</text>
+  <text x="52" y="668" fill="#94A3B8" font-family="monospace" font-size="10.5">ExcelR • Dec 2025</text>
+
+  <text x="42" y="690" fill="#F1F5F9" font-family="sans-serif" font-size="12" font-weight="bold">• HTML5 - The Language &amp; CSS3</text>
+  <text x="52" y="704" fill="#94A3B8" font-family="monospace" font-size="10.5">Infosys Springboard • Mar 2025</text>
+
+  <rect x="420" y="352" width="456" height="384" rx="12" fill="#0B1120" stroke="#A855F7" stroke-opacity="0.5" stroke-width="1.5" />
+  <text x="440" y="378" fill="#A855F7" font-family="monospace" font-size="14.5" font-weight="bold">📁 All Engineering Projects (5)</text>
+
+  <rect x="438" y="392" width="420" height="58" rx="8" fill="#111827" stroke="#EC4899" stroke-opacity="0.6" />
+  <text x="452" y="413" fill="#38BDF8" font-family="monospace" font-size="13" font-weight="bold">🛡️ ARP Shield — Spoofing Detection &amp; Monitor</text>
+  <text x="452" y="430" fill="#CBD5E1" font-family="sans-serif" font-size="11">Real-time IP-MAC anomaly alerts &amp; packet capture dashboard</text>
+  <text x="452" y="443" fill="#94A3B8" font-family="monospace" font-size="10">Java • Spring Boot • React.js • MySQL • Pcap4J</text>
+
+  <rect x="438" y="458" width="420" height="58" rx="8" fill="#111827" stroke="#1E293B" />
+  <text x="452" y="479" fill="#A855F7" font-family="monospace" font-size="13" font-weight="bold">🔀 Conversational Flowchart Builder</text>
+  <text x="452" y="496" fill="#CBD5E1" font-family="sans-serif" font-size="11">Natural-language-to-diagram editor with PNG/SVG/JSON export</text>
+  <text x="452" y="509" fill="#94A3B8" font-family="monospace" font-size="10">React • TypeScript • Vite • React Flow • Zustand • Tailwind</text>
+
+  <rect x="438" y="524" width="420" height="58" rx="8" fill="#111827" stroke="#1E293B" />
+  <text x="452" y="545" fill="#F59E0B" font-family="monospace" font-size="13" font-weight="bold">🔍 Lost &amp; Found Management System</text>
+  <text x="452" y="562" fill="#CBD5E1" font-family="sans-serif" font-size="11">Item reporting &amp; recovery portal with user/admin workflows</text>
+  <text x="452" y="575" fill="#94A3B8" font-family="monospace" font-size="10">Java • Spring Boot • React.js • MySQL • REST APIs</text>
+
+  <rect x="438" y="590" width="420" height="58" rx="8" fill="#111827" stroke="#1E293B" />
+  <text x="452" y="611" fill="#38BDF8" font-family="monospace" font-size="13" font-weight="bold">🎫 HelpDesk — Ticket Raising System</text>
+  <text x="452" y="628" fill="#CBD5E1" font-family="sans-serif" font-size="11">Role-based issue tracker with JWT auth, alerts &amp; attachments</text>
+  <text x="452" y="641" fill="#94A3B8" font-family="monospace" font-size="10">Node.js • JavaScript • REST APIs • SQLite • JWT</text>
+
+  <rect x="438" y="656" width="420" height="58" rx="8" fill="#111827" stroke="#10B981" stroke-opacity="0.6" />
+  <text x="452" y="677" fill="#10B981" font-family="monospace" font-size="13" font-weight="bold">⚡ AmpPark — Smart EV Charging Slot Booking</text>
+  <text x="452" y="694" fill="#CBD5E1" font-family="sans-serif" font-size="11">Map-based EV station finder, booking, chatbot &amp; PWA support</text>
+  <text x="452" y="707" fill="#94A3B8" font-family="monospace" font-size="10">HTML5 • CSS3 • JavaScript • Leaflet.js • OpenStreetMap</text>
+</svg>
